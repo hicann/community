@@ -38,6 +38,9 @@ sigs:
       - gitcode_id: chaotang233
         name: 唐超
         email: tangchao47@hisilicon.com
+      - gitcode_id: yangyang016
+        name: 杨阳
+        email: yangyang306@hisilicon.com
   - sig_name: ops-transformer
     maintainers:
     - gitcode_id: liudan12
