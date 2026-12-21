@@ -86,6 +86,7 @@
 ## CANN Insight系列直播
 | 时间 | 直播主题 | 归属SIG |材料归档地址 | 直播回放地址 |
 |--------|------|------|------|------|
+| 20261127 | openPangu基于昇腾950超节点低精训推实践——训练算子+低精推理专题 | - | [链接](./slides/950/20261127) | [链接](https://www.bilibili.com/video/BV1Dy1SzsEEL) |
 | 20261125 | openPangu基于昇腾950超节点低精训推实践--技术总览+低精训练专题 | - | [链接](./slides/950/20261125) | [链接](https://www.bilibili.com/video/BV1Z7yUzcEii) |
 | 20261110 | DeepSeek-V4.1-Flash MegaKernel + CANNBot-DSL 实践：大模型推理如何突破性能瓶颈 | sig-cannbot | [链接](./slides/sig-cannbot/20261110) | [链接](https://www.bilibili.com/video/BV1nHW36cEyq) |
 | 20261026 | DeepSeek推理性能跃迁4.5倍，ACL Graph技术解密 | sig-runtime | [链接](./slides/sig-runtime/20261026) | [链接](https://www.bilibili.com/video/BV1oUnZ67EZx) |
@@ -148,7 +149,8 @@
 ## CANN 线下meetup
 | 时间 | 直播主题 | 归属SIG | 材料归档地址 | 直播回放地址 |
 |--------|------|------|------|------|
-| 20261121 | CANN 油气化工专场meetup · 北京站 | - | [链接](./slides/meetup/20261121) | [链接](https://www.bilibili.com/video/BV1tHy6zxEDb) |
+| 20261128 | CANN 通信库专场 meetup · 北京站 | - | [链接](./slides/meetup/20261128) | [链接](https://www.bilibili.com/video/BV1wW1QzmEFD) |
+| 20261121 | CANN 油气化工专场 meetup · 北京站 | - | [链接](./slides/meetup/20261121) | [链接](https://www.bilibili.com/video/BV1tHy6zxEDb) |
 | 20261121 | CANNBot × MegaKernel：迈向昇腾算子开发的未来 · meetup 北京站 | - | [链接](./slides/meetup/20261121) | [链接](https://www.bilibili.com/video/BV1VKyfzJEgk) |
 | 20261024 | PyPTO算子编程专场 CANN开发者Meetup | - | [链接](./slides/meetup/20261024) | [链接](https://www.bilibili.com/video/BV1cRnR62EBy) |
 | 20261017 | CANN Bench Season1线下技术沙龙 | - | [链接](./slides/meetup/20261017) | [链接](https://www.bilibili.com/video/BV1Jtx56rEEu) |
