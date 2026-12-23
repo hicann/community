@@ -258,6 +258,7 @@ repositories:
   - gitcode_id: vINyLogY
   - gitcode_id: Deng_Pan
   - gitcode_id: test_hw_gitcode_399
+  - gitcode_id: jiaoyiming
 - repo:
   - cann/cannbot-dsl
   committers:

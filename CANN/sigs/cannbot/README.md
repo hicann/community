@@ -97,6 +97,7 @@ SIG 更多介绍请通过 [CANNBot](https://gitcode.com/cann/cannbot-skills) 代
 - 陈薪先 [@vINyLogY](https://gitcode.com/vINyLogY), *vinylogy9@gmail.com*
 - 潘登 [@Deng_Pan](https://gitcode.com/Deng_Pan), *pan.deng@huawei.com*
 - 李佳笙 [@test_hw_gitcode_399](https://gitcode.com/test_hw_gitcode_399), *jiasheng.li@huawei.com*
+- 焦一鸣 [@jiaoyiming](https://gitcode.com/jiaoyiming), *jiaoyiming2@huawei.com*
 
 **cann/cannbot-dsl**
 - 刘俊 [@liujun2025](https://gitcode.com/liujun2025), *liuhao9@huawei.com*
