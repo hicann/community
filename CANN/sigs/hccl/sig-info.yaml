@@ -89,6 +89,9 @@ repositories:
       - gitcode_id: bz_lee
         name: 李标智
         email: libiaozhi1@huawei.com
+      - gitcode_id: adum
+        name: 张鑫
+        email: zhangxin536@huawei.com
 
     - path:
       - examples
@@ -201,9 +204,9 @@ repositories:
       - CMakeLists.txt
       - src/CMakeLists.txt
       committers:
-      - gitcode_id: chenyia
-        name: 陈毅
-        email: chenyi163@huawei.com
+      - gitcode_id: bz_lee
+        name: 李标智
+        email: libiaozhi1@huawei.com
 
     - path:
       - src/ops/CMakeLists.txt
@@ -223,9 +226,9 @@ repositories:
       - src/ops/scatter/CMakeLists.txt
       - src/ops/send/CMakeLists.txt
       committers:
-      - gitcode_id: chenyia
-        name: 陈毅
-        email: chenyi163@huawei.com
+      - gitcode_id: bz_lee
+        name: 李标智
+        email: libiaozhi1@huawei.com
 
 - repo:
   - cann/hcomm
@@ -311,6 +314,9 @@ repositories:
   - gitcode_id: liuwanke152
     name: 刘万科
     email: liuwanke1@hisilicon.com
+  - gitcode_id: adum
+    name: 张鑫
+    email: zhangxin536@huawei.com
 
   entry_configs:
     - path:
@@ -372,6 +378,9 @@ repositories:
       - gitcode_id: dingweiqin_57
         name: 丁炜秦
         email: dingweiqin@huawei.com
+      - gitcode_id: temper7620
+        name: 王超
+        email: w.wangchao@huawei.com
 
     - path:
       - src/legacy/ascend950/common
@@ -384,6 +393,9 @@ repositories:
       - gitcode_id: temper7620
         name: 王超
         email: w.wangchao@huawei.com
+      - gitcode_id: chenke2026
+        name: 陈轲
+        email: chenke54@huawei.com
 
     - path:
       - src/legacy/ascend910/common
@@ -398,6 +410,9 @@ repositories:
       - gitcode_id: temper7620
         name: 王超
         email: w.wangchao@huawei.com
+      - gitcode_id: chenke2026
+        name: 陈轲
+        email: chenke54@huawei.com
 
     - path:
       - src/legacy/ascend910/framework
@@ -408,6 +423,9 @@ repositories:
       - gitcode_id: chenhao_
         name: 陈浩
         email: chenhao424@huawei.com
+      - gitcode_id: temper7620
+        name: 王超
+        email: w.wangchao@huawei.com
 
     - path:
       - src/legacy/ascend910/algorithm
@@ -418,6 +436,9 @@ repositories:
       - gitcode_id: chenhao_
         name: 陈浩
         email: chenhao424@huawei.com
+      - gitcode_id: adum
+        name: 张鑫
+        email: zhangxin536@huawei.com
 
     - path:
       - src/base_comm/resources/hccp
@@ -432,6 +453,9 @@ repositories:
       - gitcode_id: bz_lee
         name: 李标智
         email: libiaozhi1@huawei.com
+      - gitcode_id: adum
+        name: 张鑫
+        email: zhangxin536@huawei.com
 
     - path:
       - examples
@@ -551,6 +575,9 @@ repositories:
       - gitcode_id: temper7620
         name: 王超
         email: w.wangchao@huawei.com
+      - gitcode_id: adum
+        name: 张鑫
+        email: zhangxin536@huawei.com
 
     - path:
       - test/hccl_vm
