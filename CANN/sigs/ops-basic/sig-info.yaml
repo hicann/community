@@ -10,7 +10,6 @@ repositories:
   - gitcode_id: zhou-qilong
   - gitcode_id: llimwang
   - gitcode_id: rxtfeng
-  - gitcode_id: loov1
   - gitcode_id: jia0liang
   - gitcode_id: songkai111
   - gitcode_id: wangrui_
@@ -28,7 +27,6 @@ repositories:
     - gitcode_id: zhangyuxiang0119
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: jia0liang
     - gitcode_id: songkai111
     - gitcode_id: wangrui_
@@ -43,7 +41,6 @@ repositories:
     - gitcode_id: LiuXinxin23
     - gitcode_id: zhou-qilong
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: jia0liang
     - gitcode_id: songkai111
     - gitcode_id: wangrui_
@@ -64,7 +61,6 @@ repositories:
   - gitcode_id: zhou-qilong
   - gitcode_id: llimwang
   - gitcode_id: rxtfeng
-  - gitcode_id: loov1
   - gitcode_id: liu-wei
   - gitcode_id: zhangzijie
   - gitcode_id: zl_hw
@@ -102,7 +98,6 @@ repositories:
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: yue-ma
     - gitcode_id: yourealize
     - gitcode_id: clinglai0517
@@ -121,7 +116,6 @@ repositories:
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: liu-wei
     - gitcode_id: yue-ma
     - gitcode_id: yourealize
@@ -135,7 +129,6 @@ repositories:
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: yue-ma
     - gitcode_id: yourealize
     - gitcode_id: clinglai0517
@@ -158,7 +151,6 @@ repositories:
     - gitcode_id: zl_hw
     - gitcode_id: zhou-qilong
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: liu-wei
     - gitcode_id: pingchuantang
     - gitcode_id: yue-ma
@@ -195,7 +187,6 @@ repositories:
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: liu-wei
     - gitcode_id: yue-ma
     - gitcode_id: yourealize
@@ -214,7 +205,6 @@ repositories:
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: liu-wei
     - gitcode_id: yue-ma
     - gitcode_id: sunhao_hw
@@ -226,7 +216,6 @@ repositories:
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
     - gitcode_id: rxtfeng
-    - gitcode_id: loov1
     - gitcode_id: liu-wei
     - gitcode_id: zhangzijie
     - gitcode_id: zl_hw
@@ -257,7 +246,6 @@ repositories:
   - gitcode_id: zhou-qilong
   - gitcode_id: llimwang
   - gitcode_id: rxtfeng
-  - gitcode_id: loov1
   - gitcode_id: wangrui_
   - gitcode_id: songkai111
   - gitcode_id: zhangzijie
@@ -321,7 +309,6 @@ repositories:
     - gitcode_id: zhangyuxiang0119
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
@@ -391,7 +378,6 @@ repositories:
     - gitcode_id: wangrui_
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
     - gitcode_id: zl_hw
@@ -416,7 +402,6 @@ repositories:
     - gitcode_id: jia0liang
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
     - gitcode_id: zl_hw
@@ -461,7 +446,6 @@ repositories:
     - gitcode_id: su-yueming
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
@@ -568,7 +552,6 @@ repositories:
     - gitcode_id: zhangyuxiang0119
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
@@ -596,7 +579,6 @@ repositories:
     - gitcode_id: zhajianqing123
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
@@ -624,7 +606,6 @@ repositories:
     - gitcode_id: renruhai
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhanw_coding
@@ -647,7 +628,6 @@ repositories:
     - gitcode_id: wangrui_
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
     - gitcode_id: zl_hw
@@ -673,7 +653,6 @@ repositories:
     - gitcode_id: liu-wei
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
@@ -701,7 +680,6 @@ repositories:
     - gitcode_id: demoauguste
     - gitcode_id: zhou-qilong
     - gitcode_id: llimwang
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
@@ -725,7 +703,6 @@ repositories:
     - gitcode_id: zhangyuxiang0119
     - gitcode_id: llimwang
     - gitcode_id: zhou-qilong
-    - gitcode_id: loov1
     - gitcode_id: wangrui_
     - gitcode_id: songkai111
     - gitcode_id: zhangzijie
@@ -765,7 +742,6 @@ repositories:
     - gitcode_id: renruhai
     - gitcode_id: liu-wei
     - gitcode_id: zhou-qilong
-    - gitcode_id: loov1
     - gitcode_id: fullt
     - gitcode_id: zhanw_coding
     - gitcode_id: andong_hw
@@ -782,7 +758,6 @@ repositories:
   - cann/atvoss
   committers:
   - gitcode_id: zhou-qilong
-  - gitcode_id: loov1
   - gitcode_id: jia0liang
   - gitcode_id: wangrui_
   - gitcode_id: llimwang
@@ -828,7 +803,6 @@ repositories:
 - repo:
   - cann/ops-ras
   committers:
-  - gitcode_id: loov1
   - gitcode_id: rxtfeng
   - gitcode_id: FelixTang7
   - gitcode_id: yue-ma

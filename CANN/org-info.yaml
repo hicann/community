@@ -6,9 +6,6 @@ sigs:
       - gitcode_id: zhou-qilong
         name: 周奇龙
         email: zhouqilong2@huawei.com
-      - gitcode_id: loov1
-        name: 徐鲁威
-        email: xuluwei@huawei.com
       - gitcode_id: llimwang
         name: 王林木
         email: wanglinmu@huawei.com
@@ -21,6 +18,12 @@ sigs:
       - gitcode_id: clinglai0517
         name: 赖长铃
         email: laichangling@huawei.com
+      - gitcode_id: liu-wei
+        name: 刘伟
+        email: lovline.liuwei@huawei.com
+      - gitcode_id: renruhai
+        name: 任如海
+        email: renruhai1@huawei.com
   - sig_name: ops-nn
     maintainers:
       - gitcode_id: tangweiwei2

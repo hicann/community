@@ -33,11 +33,12 @@ ops-basic SIG是负责维护和开发深度学习框架中核心、基础算子(
 
 ### Maintainer列表
 - 周奇龙[@zhou-qilong](https://gitcode.com/zhou-qilong), *zhouqilong2@huawei.com*
-- 徐鲁威[@loov1](https://gitcode.com/loov1), *xuluwei@huawei.com*
 - 王林木[@llimwang](https://gitcode.com/llimwang), *wanglinmu@huawei.com*
 - 冯彤[@rxtfeng](https://gitcode.com/rxtfeng), *fengtong5@huawei.com*
 - 宋恺[@songkai111](https://gitcode.com/songkai111), *songkai16@huawei.com*
 - 赖长铃[@clinglai0517](https://gitcode.com/clinglai0517), *laichangling@huawei.com*
+- 刘伟[@liu-wei](https://gitcode.com/liu-wei), *lovline.liuwei@huawei.com*
+- 任如海[@renruhai](https://gitcode.com/renruhai), *renruhai1@huawei.com*
 
 ### Committer列表
 - 骆文[@luowen203_gg123](https://gitcode.com/luowen203_gg123), *luowen16@huawei.com*
