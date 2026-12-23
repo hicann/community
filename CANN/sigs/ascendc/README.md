@@ -77,6 +77,19 @@ Ascend C总体逻辑架构图如下所示：
     - Niktin Anatoly[@nikitinas](https://gitcode.com/zhuliangying), *nikitin.anatoly1@huawei.com*
     - 柏恒[@bai_heng](https://gitcode.com/bai_heng), *baiheng5@huawei.com*
 
+- ### ascend-rust：https://gitcode.com/cann/ascend-rust
+  - #### 简介：面向昇腾 NPU 的 Rust 编程语言。
+  - #### Committer 列表：
+    - 王豫[@ITWOI](https://gitcode.com/ITWOI), *yuwang_cs@nju.edu.cn*
+    - 黄宗博[@m0_70267477](https://gitcode.com/m0_70267477), *1398823565@qq.com*
+    - 贾恒宇[@m0_73673015](https://gitcode.com/m0_73673015), *1984776641@qq.com*
+    - 吴兆麟[@wuzhaolin](https://gitcode.com/wuzhaolin), *wuzhaolin@huawei.com*
+    - 田宏民[@horming](https://gitcode.com/horming), *tianhongmin@huawei.com*
+    - 吴洋[@wuyang_hw](https://gitcode.com/wuyang_hw), *wuyang74@hisilicon.com*
+
+
+
+
 # 项目路标
 
 - [Ascend C Development Roadmap (2026 Q2)](https://gitcode.com/cann/asc-devkit/issues/316)；

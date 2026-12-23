@@ -372,3 +372,14 @@ repositories:
   - gitcode_id: ljtyzx
   - gitcode_id: SuKun
   - gitcode_id: amindover
+
+- repo:
+  - cann/ascend-rust
+  committers:
+  - gitcode_id: ITWOI
+  - gitcode_id: m0_70267477
+  - gitcode_id: m0_73673015
+  - gitcode_id: wuzhaolin
+  - gitcode_id: horming
+  - gitcode_id: wuyang_hw
+  contributors: []
