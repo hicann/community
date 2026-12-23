@@ -52,10 +52,6 @@
 
 <img src="../../../figures/sig/recipes_wechat_qrcode.png" alt="recipes SIG 微信交流群" width="180" />
 
-*   **飞书交流群**（扫码入群，若二维码失效请联系 Maintainer）
-
-<img src="../../../figures/sig/recipes_feishu_qrcode.jpg" alt="recipes SIG 飞书交流群" width="180" />
-
 ### 📝 SIG成员（Members）
 
 #### Maintainer列表
@@ -87,4 +83,5 @@
 - 王蓓 [[@MionLAN]](https://gitcode.com/MionLAN), *wangbei5@huawei.com*
 - 谢盛伟 [[@xieshengwei1024]](https://gitcode.com/xieshengwei1024), *xieshengwei3@huawei.com*
 - 陆威 [[@luwei_1104]](https://gitcode.com/luwei_1104), *luwei44@huawei.com*
+- 田佳渊 [[@tianjyoi]](https://gitcode.com/tian-ccs), *tianjiayuan@huawei.com*
 - 李祎杰 [[@yijie19]](https://gitcode.com/yijie19), *liyijie19@huawei.com*
