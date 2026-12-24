@@ -89,6 +89,8 @@ SIG 更多介绍请通过 [CANNBot](https://gitcode.com/cann/cannbot-skills) 代
 - 郭铭策 [@guomc9](https://gitcode.com/guomc9)
 - 杨子奇 [@yangziqi_007](https://gitcode.com/yangziqi_007)
 - 王晨阳 [@chenyangwang2](https://gitcode.com/chenyangwang2), *wangchenyang58@huawei.com*
+- 李子琦 [@Liziqi77](https://gitcode.com/Liziqi77), *liziqi_ing@163.com*
+- 温中镇 [@gcw_jgaxEIUq](https://gitcode.com/gcw_jgaxEIUq), *wenzhongzhen3@huawei.com*
 
 **cann/cann-bench**
 - 苏跃明 [@su-yueming](https://gitcode.com/su-yueming), *suyueming@huawei.com*

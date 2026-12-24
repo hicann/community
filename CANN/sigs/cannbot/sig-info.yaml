@@ -293,6 +293,16 @@ repositories:
     - gitcode_id: xchang1121
     - gitcode_id: jon_jin
   - path:
+    - plugins-community/tilelang2ascendc-ops-generator
+    committers:
+    - gitcode_id: Liziqi77
+    - gitcode_id: gcw_jgaxEIUq
+  - path:
+    - plugins-community/ascendc-ops-perf-evolution
+    committers:
+    - gitcode_id: Liziqi77
+    - gitcode_id: jon_jin
+  - path:
     - harness
     committers:
     - gitcode_id: zhou-qilong
@@ -408,6 +418,8 @@ repositories:
     - gitcode_id: guomc9
     - gitcode_id: yangziqi_007
     - gitcode_id: chenyangwang2
+    - gitcode_id: Liziqi77
+    - gitcode_id: gcw_jgaxEIUq
 - repo:
   - cann/cannbot-knowledge
   committers:
