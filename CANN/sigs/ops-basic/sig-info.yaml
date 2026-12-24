@@ -262,6 +262,7 @@ repositories:
   - gitcode_id: jiangjiawei
   - gitcode_id: Anthony0331
   - gitcode_id: ji-songyuan
+  - gitcode_id: zhangxu-
   entry_configs:
   - path:
     - "*/*/op_host/op_api/*.h"
@@ -461,6 +462,7 @@ repositories:
     - gitcode_id: jiangjiawei
     - gitcode_id: Anthony0331
     - gitcode_id: ji-songyuan
+    - gitcode_id: zhangxu-
   - path:
     - math/accumulate_nv2
     - math/acos
@@ -567,6 +569,7 @@ repositories:
     - gitcode_id: jiangjiawei
     - gitcode_id: Anthony0331
     - gitcode_id: ji-songyuan
+    - gitcode_id: zhangxu-
   - path:
     - math/add_lora
     - math/transform_bias_rescale_qkv
