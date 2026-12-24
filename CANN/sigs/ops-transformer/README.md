@@ -62,8 +62,6 @@
 - 张硕累 [@zhangshuoleiokok](https://gitcode.com/zhangshuoleiokok), *zhangshuolei1@huawei.com*
 - 魏纳川 [@Wei_NaChuan](https://gitcode.com/Wei_NaChuan), *weinachuan1@huawei.com*
 - 杨子奇 [@yangziqi_007](https://gitcode.com/yangziqi_007), *yangziqi4@huawei.com*
-- 赵志勇 [@zzy__](https://gitcode.com/zzy__), *zhaozhiyong15@hisilicon.com*
-- 张海杰 [@haijie_699874](https://gitcode.com/haijie_699874), *zhanghaijie4@hisilicon.com*
 - 沈维铃 [@shen_weiling](https://gitcode.com/shen_weiling), *shenweiling@huawei.com*
 - 唐浩 [@tang-hao-hw-gitcode](https://gitcode.com/tang-hao-hw-gitcode), *tanghao71@hisilicon.com*
 - 鞠阳 [@juyangokok](https://gitcode.com/juyangokok), *juyang@huawei.com*
@@ -82,7 +80,6 @@
 - 林竹 [@coder_linx](https://gitcode.com/coder_linx), *linzhu3@huawei.com*
 - 宋炯辉 [@songjionghui](https://gitcode.com/songjionghui), *songjionghui@huawei.com*
 - 王哲 [@wangzhe123456789](https://gitcode.com/wangzhe123456789), *wangzhe92@huawei.com*
-- 黄立 [@huang_li](https://gitcode.com/huang_li), *huangli84@hisilicon.com*
 - 徐柯南 [@kknan](https://gitcode.com/kknan), *xukenan@huawei.com*
 - 石睿 [@shi-rui](https://gitcode.com/shi-rui), *shirui17@huawei.com*
 - 陈鹏屹 [@cpy_123456](https://gitcode.com/cpy_123456), *chenpengyi@huawei.com*
@@ -110,6 +107,16 @@
 - 曾治国 [@zzg_code](https://gitcode.com/zzg_code), *zengzhiguo1@huawei.com*
 - 王靖权 [@adamlwang](https://gitcode.com/adamlwang), *wangjingquan2@huawei.com*
 - 丁伟 [@dingwei002](https://gitcode.com/dingwei002), *dingwei2@huawei.com*
+
+- 李佳敏 [@lijiamin2025](https://gitcode.com/lijiamin2025), *lijiamin24@huawei.com*
+- 高可名 [@comic97](https://gitcode.com/comic97), *gaokeming@hisilicon.com*
+- 陈逸舟 [@chenyizhou](https://gitcode.com/chenyizhou), *chenyizhou6@huawei.com*
+- 陈曦 [@CoderChenxi](https://gitcode.com/CoderChenxi), *chenxi116@huawei.com*
+- 陈欣 [@chenxin_169](https://gitcode.com/chenxin_169), *chenxin169@hisilicon.com*
+- 舒浩杰 [@jayshu](https://gitcode.com/jayshu), *shuhaojie@huawei.com*
+- 林程浩 [@lccchh](https://gitcode.com/lccchh), *linchenghao@huawei.com*
+- 杨志鹏 [@yang-zhipeng19](https://gitcode.com/yang-zhipeng19)
+- 陈泽宇 [@chenzeyu28](https://gitcode.com/chenzeyu28), *chenzeyu28@huawei.com*
 
 ## 细分领域：
 ## moe committer列表：
@@ -149,6 +156,8 @@
 - 陈黄威 [@huang-wei-chen](https://gitcode.com/huang-wei-chen), *chenhuangwei1@huawei.com*
 
 ## gmm committer列表：
+- 李佳敏 [@lijiamin2025](https://gitcode.com/lijiamin2025), *lijiamin24@huawei.com*
+- 舒浩杰 [@jayshu](https://gitcode.com/jayshu), *shuhaojie@huawei.com*
 - 陈康 [@chenkang30](https://gitcode.com/chenkang30), *chenkang30@huawei.com*
 - 王永光 [@wangyongguang](https://gitcode.com/wangyongguang), *wangyongguang1@huawei.com*
 - 陈琳鑫 [@chen-linxin4](https://gitcode.com/chen-linxin4), *chenlinxin4@huawei.com*
@@ -183,6 +192,14 @@
 - 程志炜 [@cheng_zhiwei](https://gitcode.com/cheng_zhiwei), *chengzhiwei10@huawei.com*
 
 ## attention committer列表：
+- 李佳敏 [@lijiamin2025](https://gitcode.com/lijiamin2025), *lijiamin24@huawei.com*
+- 高可名 [@comic97](https://gitcode.com/comic97), *gaokeming@hisilicon.com*
+- 陈逸舟 [@chenyizhou](https://gitcode.com/chenyizhou), *chenyizhou6@huawei.com*
+- 陈曦 [@CoderChenxi](https://gitcode.com/CoderChenxi), *chenxi116@huawei.com*
+- 陈欣 [@chenxin_169](https://gitcode.com/chenxin_169), *chenxin169@hisilicon.com*
+- 林程浩 [@lccchh](https://gitcode.com/lccchh), *linchenghao@huawei.com*
+- 杨志鹏 [@yang-zhipeng19](https://gitcode.com/yang-zhipeng19)
+- 陈泽宇 [@chenzeyu28](https://gitcode.com/chenzeyu28), *chenzeyu28@huawei.com*
 - 杨彬榕 [@yang-binrong](https://gitcode.com/yang-binrong), *yangbinrong@huawei.com*
 - 高翔 [@gaoxiang618](https://gitcode.com/gaoxiang618), *gaoxiang26@huawei.com*
 - 黄伟 [@huangwei791](https://gitcode.com/huangwei791), *huangwei791@huawei.com*
@@ -194,14 +211,11 @@
 - 张硕累 [@zhangshuoleiokok](https://gitcode.com/zhangshuoleiokok), *zhangshuolei1@huawei.com*
 - 魏纳川 [@Wei_NaChuan](https://gitcode.com/Wei_NaChuan), *weinachuan1@huawei.com*
 - 杨子奇 [@yangziqi_007](https://gitcode.com/yangziqi_007), *yangziqi4@huawei.com*
-- 赵志勇 [@zzy__](https://gitcode.com/zzy__), *zhaozhiyong15@hisilicon.com*
-- 张海杰 [@haijie_699874](https://gitcode.com/haijie_699874), *zhanghaijie4@hisilicon.com*
 - 沈维铃 [@shen_weiling](https://gitcode.com/shen_weiling), *shenweiling@huawei.com*
 - 唐浩 [@tang-hao-hw-gitcode](https://gitcode.com/tang-hao-hw-gitcode), *tanghao71@hisilicon.com*
 - 鞠阳 [@juyangokok](https://gitcode.com/juyangokok), *juyang@huawei.com*
 - 宋炯辉 [@songjionghui](https://gitcode.com/songjionghui), *songjionghui@huawei.com*
 - 王哲 [@wangzhe123456789](https://gitcode.com/wangzhe123456789), *wangzhe92@huawei.com*
-- 黄立 [@huang_li](https://gitcode.com/huang_li), *huangli84@hisilicon.com*
 - 林竹 [@coder_linx](https://gitcode.com/coder_linx), *linzhu3@huawei.com*
 - 丁勇 [@xuanyuandy](https://gitcode.com/xuanyuandy), *dingyong19@huawei.com*
 - 韩孝斌 [@L_Euler](https://gitcode.com/L_Euler), *hanxiaobin3@huawei.com*

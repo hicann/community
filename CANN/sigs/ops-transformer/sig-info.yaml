@@ -103,6 +103,8 @@ repositories:
     - gitcode_id: jiang-lirui
     - gitcode_id: shen_weiling
     - gitcode_id: shasha_an
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
   - path: # attention/common/op_host arch22
     - "attention/common/op_host/fia_tiling_schedule_recorder.h"
     - "attention/common/op_host/split_core.cpp"
@@ -111,6 +113,8 @@ repositories:
     - gitcode_id: monologue815
     - gitcode_id: L_Euler
     - gitcode_id: shasha_an
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
   - path: # attention/common/op_host arch35
     - "attention/common/op_host/split_core_v2.cpp"
     - "attention/common/op_host/split_core_v2.h"
@@ -118,6 +122,8 @@ repositories:
     - gitcode_id: jiang-lirui
     - gitcode_id: shen_weiling
     - gitcode_id: shasha_an
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
   - path: # attention/common/op_kernel 公共
     - "attention/common/op_kernel/const_def.h"
     - "attention/common/op_kernel/arch_info.h"
@@ -137,6 +143,7 @@ repositories:
     - gitcode_id: jiang-lirui
     - gitcode_id: shen_weiling
     - gitcode_id: lining_210
+    - gitcode_id: yang-zhipeng19
   - path: # attention/common/op_kernel matmul&buffer_manager
     - "attention/common/op_kernel/attn_buffer.h"
     - "attention/common/op_kernel/attn_buffer_manager.h"
@@ -152,6 +159,8 @@ repositories:
     committers:
     - gitcode_id: jiang-lirui
     - gitcode_id: shasha_an
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
   - path: # attention/common/op_kernel vector&vf
     - "attention/common/op_kernel/*/vf"
     - "attention/common/op_kernel/vector_common.h"
@@ -159,6 +168,7 @@ repositories:
     - gitcode_id: jiang-lirui
     - gitcode_id: wangzhe123456789
     - gitcode_id: songjionghui
+    - gitcode_id: chenzeyu28
   - path: # attention/common/op_kernel feature
     - "attention/common/op_kernel/init_output.h"
     - "attention/common/op_kernel/attn_sink_gs1.h"
@@ -167,6 +177,8 @@ repositories:
     - gitcode_id: xtqh
     - gitcode_id: shasha_an
     - gitcode_id: shen_weiling
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
   - path: # attention/common/op_kernel arch22
     - "attention/common/op_kernel/arch22"
     committers:
@@ -182,11 +194,15 @@ repositories:
     - gitcode_id: xtqh
     - gitcode_id: wangzhe123456789
     - gitcode_id: songjionghui
+    - gitcode_id: chenzeyu28
     - gitcode_id: shasha_an
     - gitcode_id: shen_weiling
     - gitcode_id: lining_210
+    - gitcode_id: yang-zhipeng19
     - gitcode_id: tang-hao-hw-gitcode
     - gitcode_id: yang-binrong
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
   - path: # attention/common/
     - "attention/common"
     committers:
@@ -194,14 +210,18 @@ repositories:
     - gitcode_id: xtqh
     - gitcode_id: wangzhe123456789
     - gitcode_id: songjionghui
+    - gitcode_id: chenzeyu28
     - gitcode_id: shasha_an
     - gitcode_id: shen_weiling
     - gitcode_id: lining_210
+    - gitcode_id: yang-zhipeng19
     - gitcode_id: tang-hao-hw-gitcode
     - gitcode_id: yang-binrong
     - gitcode_id: monologue815
     - gitcode_id: L_Euler
     - gitcode_id: xuanyuandy
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
 
   - path: # 稠密FA非量化
     - "attention/flash_attn"
@@ -211,6 +231,7 @@ repositories:
     committers:
     - gitcode_id: jiang-lirui
     - gitcode_id: xtqh
+    - gitcode_id: comic97
 
   - path: # 稠密FA全量化
     - "attention/quant_flash_attn"
@@ -221,6 +242,7 @@ repositories:
     - gitcode_id: jiang-lirui
     - gitcode_id: shen_weiling
     - gitcode_id: lining_210
+    - gitcode_id: yang-zhipeng19
 
   - path: # 稀疏FA
     - "attention/sparse_flash_attention"
@@ -239,6 +261,10 @@ repositories:
     - gitcode_id: monologue815
     - gitcode_id: cc-z
     - gitcode_id: zzzzzzyf_
+    - gitcode_id: lijiamin2025
+    - gitcode_id: chenyizhou
+    - gitcode_id: lccchh
+    - gitcode_id: chenzeyu28
 
   - path: # LI
     - "attention/lightning_indexer"
@@ -251,6 +277,7 @@ repositories:
     - gitcode_id: jiang-lirui
     - gitcode_id: wangzhe123456789
     - gitcode_id: songjionghui
+    - gitcode_id: chenzeyu28
     - gitcode_id: monologue815
     - gitcode_id: guijianwei
     - gitcode_id: yu-xinjie62
@@ -263,6 +290,7 @@ repositories:
     - gitcode_id: jiang-lirui
     - gitcode_id: wangzhe123456789
     - gitcode_id: songjionghui
+    - gitcode_id: chenzeyu28
     - gitcode_id: monologue815
     - gitcode_id: guijianwei
     - gitcode_id: yu-xinjie62
@@ -273,6 +301,8 @@ repositories:
     committers:
     - gitcode_id: jiang-lirui
     - gitcode_id: shasha_an
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
 
   - path: # liner attention, GDN
     - "attention/recurrent_gated_delta_rule"
@@ -298,6 +328,8 @@ repositories:
     - gitcode_id: monologue815
     - gitcode_id: xuchengyang
     - gitcode_id: guijianwei
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
     
   - path: # mla_prolog
     - "attention/mla_prolog"
@@ -306,6 +338,8 @@ repositories:
     committers:
     - gitcode_id: jiang-lirui
     - gitcode_id: shasha_an
+    - gitcode_id: chenxin_169
+    - gitcode_id: CoderChenxi
 
   - path:
     - attention
@@ -327,14 +361,11 @@ repositories:
     - gitcode_id: zhangshuoleiokok
     - gitcode_id: Wei_NaChuan
     - gitcode_id: yangziqi_007
-    - gitcode_id: zzy__
-    - gitcode_id: haijie_699874
     - gitcode_id: shen_weiling
     - gitcode_id: tang-hao-hw-gitcode
     - gitcode_id: juyangokok
     - gitcode_id: songjionghui
     - gitcode_id: wangzhe123456789
-    - gitcode_id: huang_li
     - gitcode_id: coder_linx
     - gitcode_id: xuanyuandy
     - gitcode_id: L_Euler
@@ -349,6 +380,14 @@ repositories:
     - gitcode_id: xuchengyang
     - gitcode_id: lining_210
     - gitcode_id: cheng_zhiwei
+    - gitcode_id: lijiamin2025
+    - gitcode_id: comic97
+    - gitcode_id: chenyizhou
+    - gitcode_id: CoderChenxi
+    - gitcode_id: chenxin_169
+    - gitcode_id: lccchh
+    - gitcode_id: yang-zhipeng19
+    - gitcode_id: chenzeyu28
 
   - path:
     - ffn
@@ -385,6 +424,8 @@ repositories:
     - gitcode_id: kdy18482276080
     - gitcode_id: Julius47
     - gitcode_id: cheng_zhiwei
+    - gitcode_id: lijiamin2025
+    - gitcode_id: jayshu
 
   - path:
     - mc2
