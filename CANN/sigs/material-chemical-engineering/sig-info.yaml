@@ -7,13 +7,16 @@ repositories:
 - repo:
   - cann/mat-chem-sim-pred
   committers:
+  - gitcode_id: weixin_70309958
+    name: 滕雯娟
+    email: 920501429@qq.com
   - gitcode_id: magiclf0716
     name: 刘非
     email: liuf23357@gmail.com
   - gitcode_id: xiachenyang
     name: 夏晨阳
     email: xiachenyang@honeycombtech.com
-  - gitcode_id: YFTian
+  - gitcode_id: gcw_aFElX4nd
     name: 田玉峰
     email: tianyufeng@honeycombtech.com
   - gitcode_id: haikuo

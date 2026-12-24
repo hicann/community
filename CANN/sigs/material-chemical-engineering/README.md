@@ -24,9 +24,10 @@ Material Chemical Engineering SIG是 CANN 面向工业制造的领域算子仓�
 - 高菲 [@gaofei06](https://gitcode.com/gaofei06), gaofei06@petrochina.com.cn
 - 祝晓庆 [@xiaoqingzhu](https://gitcode.com/xiaoqingzhu), qingxiaopig@163.com
 ### Committer列表
+- 滕雯娟 [@weixin_70309958](https://gitcode.com/weixin_70309958), 920501429@qq.com
 - 高梓博 [@gaozibo](https://gitcode.com/gaozibo), gaozibo@petrochina.com.cn
-- 夏晨阳[@xiachenyang](https://gitcode.com/xiachenyang), xiachenyang@honeycombtech.com
-- 田玉峰[@YFTian](https://gitcode.com/YFTian), tianyufeng@honeycombtech.com
+- 夏晨阳 [@xiachenyang](https://gitcode.com/xiachenyang), xiachenyang@honeycombtech.com
+- 田玉峰 [@gcw_aFElX4nd](https://gitcode.com/gcw_aFElX4nd), tianyufeng@honeycombtech.com
 - 刘非 [@magiclf0716](https://gitcode.com/magiclf0716), liuf23357@gmail.com
 - 刘海东 [@haikuo](https://gitcode.com/haikuo), aliutec@163.com
 - 马博文 [@TokenDance](https://gitcode.com/TokenDance), iambowen.m@qq.com
