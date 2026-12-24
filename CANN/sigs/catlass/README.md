@@ -43,6 +43,7 @@ CATLASS API 架构图：
 - 张浩波[@init__zhb__](https://gitcode.com/init__zhb__), *<zhanghaobo6@huawei.com>*
 - 倪宇昊[@CheaterAbec](https://gitcode.com/CheaterAbec), *<niyuhao2@huawei.com>*
 - 陈昊文[@Chen_HaoWen](https://gitcode.com/Chen_HaoWen), *<chenhaowen12@huawei.com>*
+- 李帅江[@csdn_onlyoh](https://gitcode.com/csdn_onlyoh), *<lishuaijiang3@huawei.com>*
 
 ### CATCCOS: [https://gitcode.com/cann/catccos](https://gitcode.com/cann/catccos)
 
@@ -52,6 +53,7 @@ CATLASS API 架构图：
 - 尹祺然[@nino888](https://gitcode.com/nino888), *<yinqiran1@huawei.com>*
 - 张云淞[@triwooder](https://gitcode.com/triwooder), *<zhangyunsong3@huawei.com>*
 - 李绍勋[@lishaoxun](https://gitcode.com/lishaoxun), *<lishaoxun1@huawei.com>*
+- 李帅江[@csdn_onlyoh](https://gitcode.com/csdn_onlyoh), *<lishuaijiang3@huawei.com>*
 
 ## 项目路标
 

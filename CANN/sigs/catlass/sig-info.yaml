@@ -24,6 +24,7 @@ repositories:
   - gitcode_id: init__zhb__
   - gitcode_id: CheaterAbec
   - gitcode_id: Chen_HaoWen
+  - gitcode_id: csdn_onlyoh
   entry_configs: 
   - path: 
     - tools
@@ -38,3 +39,4 @@ repositories:
     - gitcode_id: triwooder
     - gitcode_id: lishaoxun
     - gitcode_id: nino888
+    - gitcode_id: csdn_onlyoh
