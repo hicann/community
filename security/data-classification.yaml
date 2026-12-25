@@ -1,0 +1,77 @@
+version: 3
+updated: 2026-12-22
+scope: gitcode
+view: contribution
+source: security/data-classification.md
+
+levels:
+  - id: L1
+    name: public
+    label: 公开
+    definition: 已向社区公开的贡献与协作数据
+    controls:
+      - license-compliance
+      - integrity-check
+  - id: L2
+    name: internal
+    label: 内部
+    definition: 贡献过程中未公开的数据（仅授权人员可见）
+    controls:
+      - identity-auth
+      - least-privilege
+      - access-audit
+      - log-desensitization
+  - id: L3
+    name: sensitive
+    label: 敏感
+    definition: 泄露会造成安全或合规损害的数据（凭据、未披露安全信息、个人信息）
+    controls:
+      - encryption
+      - no-secret-in-repo
+      - access-approval
+      - access-audit
+      - credential-rotation-90d
+      - desensitization
+      - deletion-on-request
+
+data_categories:
+  - id: merged-contributions
+    name: 已合入贡献内容
+    examples: 已合入的源码、文档、配置变更
+    level: L1
+    owner: 贡献者 / 仓库 Maintainer
+  - id: collaboration-records
+    name: 协作与评审记录
+    examples: Issue、PR 描述与评论、评审意见、标签 / 里程碑
+    level: L1
+    owner: 仓库 Maintainer
+  - id: releases-and-artifacts
+    name: 发布与制品
+    examples: Release、发布说明、制品附件
+    level: L1
+    owner: 仓库 Maintainer
+  - id: contribution-in-progress
+    name: 贡献过程数据
+    examples: 未合入分支 / 草稿变更、评审中 PR、Actions 配置与内部构建日志
+    level: L2
+    owner: 贡献者 / 基础设施 SIG
+  - id: repo-config-and-permissions
+    name: 仓库配置与权限
+    examples: 分支保护、CODEOWNERS、成员与权限配置、审计日志
+    level: L2
+    owner: 基础设施 SIG / 仓库 Maintainer
+  - id: credentials-and-keys
+    name: 凭据与密钥
+    examples: Secrets、Token、AK/SK、私钥、Webhook 密钥
+    level: L3
+    owner: 基础设施 SIG
+  - id: undisclosed-security-info
+    name: 未披露安全信息
+    examples: 漏洞细节、安全测试报告
+    level: L3
+    owner: 安全 SIG
+  - id: personal-info
+    name: 个人信息
+    examples: GitCode 账号、邮箱、签名身份
+    level: L3
+    owner: 基础设施 SIG
