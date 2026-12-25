@@ -73,7 +73,7 @@ repositories:
     committers:
     - gitcode_id: guomc9
     - gitcode_id: chenxingyu18
-    - gitcode_id: DaiHuina1
+    - gitcode_id: tangbiao18
   - path:
     - community/model/model-recommend-adaptation
     - community/model/model-recommend-analysis
@@ -249,6 +249,7 @@ repositories:
     - gitcode_id: guomc9
     - gitcode_id: yangziqi_007
     - gitcode_id: chenxingyu18
+    - gitcode_id: tangbiao18
 - repo:
   - cann/cann-bench
   committers:
@@ -349,7 +350,7 @@ repositories:
     - plugins-official/triton-op-generator
     committers:
     - gitcode_id: chenxingyu18
-    - gitcode_id: DaiHuina1
+    - gitcode_id: tangbiao18
     - gitcode_id: w00934874
   - path:
     - plugins-official/hccl-op-generator
@@ -420,6 +421,7 @@ repositories:
     - gitcode_id: chenyangwang2
     - gitcode_id: Liziqi77
     - gitcode_id: gcw_jgaxEIUq
+    - gitcode_id: tangbiao18
 - repo:
   - cann/cannbot-knowledge
   committers:
@@ -447,6 +449,7 @@ repositories:
     committers:
     - gitcode_id: guomc9
     - gitcode_id: qq_41667743
+    - gitcode_id: tangbiao18
   - path:
     - knowledge/ops/catlass
     committers:
