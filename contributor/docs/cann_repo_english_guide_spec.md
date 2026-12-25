@@ -81,8 +81,8 @@
 
 | 文件 | 按钮显示文本 | 链接目标 |
 |------|-------------|---------|
-| `README.md`（中文版） | ` 简体中文\| English` | `English` 链接到 `README_en.md`，`简体中文` 为纯文本 |
-| `README_en.md`（英文版） | `English \| 简体中文` | `English` 为纯文本，`简体中文` 链接到 `README.md` |
+| `README.md`（中文版） | `简体中文 \| English` | `English`链接到 `README_en.md`，`简体中文`为纯文本 |
+| `README_en.md`（英文版） | `English \| 简体中文` | `English`为纯文本，`简体中文`链接到`README.md` |
 
 ### 示例
 
