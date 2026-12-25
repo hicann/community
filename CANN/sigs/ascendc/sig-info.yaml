@@ -36,6 +36,7 @@ repositories:
   - gitcode_id: ascendhjh
   - gitcode_id: chenma
   - gitcode_id: chenkunjie0506
+  - gitcode_id: pengcheng1024
   entry_configs:
   - path:
     - cmake
