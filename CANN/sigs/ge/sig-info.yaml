@@ -21,6 +21,8 @@ repositories:
   - gitcode_id: zhujingjing
   - gitcode_id: liyuewei
   - gitcode_id: niuyuhu
+  - gitcode_id: gcw_V3YyYBt1
+  - gitcode_id: Jett_Woo
   entry_configs:
   - path:
     - super_kernel/src/superkernel/__init__.py

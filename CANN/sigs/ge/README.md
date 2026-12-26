@@ -87,6 +87,8 @@ GE SIG 是 CANN 图模式研发的技术兴趣小组，聚焦于**图编译器�
 - 郭培安[@guopeian](https://gitcode.com/guopeian),*guopeian1@hisilicon.com*
 - 王宇晨[@yuchen97](https://gitcode.com/yuchen97),*wangyuchen38@huawei.com*
 - 朱新成[@SeasonChu](https://gitcode.com/SeasonChu),*zhuxincheng2@huawei.com*
+- 高鑫[@gcw_V3YyYBt1](https://gitcode.com/gcw_V3YyYBt1),*gaoxin32@huawei.com*
+- 吴金腾[@Jett_Woo](https://gitcode.com/Jett_Woo),*wujinteng1@huawei.com*
 
 ## 社区运作
 
